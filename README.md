@@ -1,6 +1,9 @@
 # axi-THINC-WLIC_scheme-based_CLSVOF_method
 This repository contain the codes (written in C++) for axi-THINC/WLIC scheme-based CLSVOF method. Finite Volume Method is used to discretize the governing equations.
 
+# Publication
+Orkodip Mookherjee, Shantanu Pramanik, and Atul Sharma. "A novel THINC scheme-based CLSVOF method for axisymmetric two-phase flows." Computer Physics Communications 314 (2025): 109673.
+
 # Software requirements
 This solver needs:
 
